@@ -1,0 +1,15 @@
+/target
+/fuzz/target
+fuzz/artifacts/
+
+# Generated channel/session state files
+channel_state.json
+alice_partial.json
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
